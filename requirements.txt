@@ -10,7 +10,7 @@ numpy==2.4.4
 python-dotenv==1.2.2
 rank-bm25==0.2.2
 psycopg2-binary==2.9.10
-PyMySQL==1.2.0
+PyMySQL==1.2.4
 # ── Dependencias de Seguridad ────────────────────────────
 argon2-cffi==25.1.0
 cryptography==45.0.3
